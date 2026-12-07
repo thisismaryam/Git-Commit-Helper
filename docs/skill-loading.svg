@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="360" viewBox="0 0 1120 360" role="img" aria-labelledby="title description">
+  <title id="title">How an agent loads a skill</title>
+  <desc id="description">Three left-to-right stages show the skill metadata, its instructions, and any extra files becoming available.</desc>
+  <rect width="1120" height="360" fill="#f7f8fc"/>
+  <text x="560" y="52" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#18233b">How an agent loads a skill</text>
+
+  <g font-family="Arial, sans-serif">
+    <rect x="35" y="105" width="300" height="190" rx="14" fill="#ffffff" stroke="#3559a8" stroke-width="2"/>
+    <text x="60" y="143" font-size="18" font-weight="700" fill="#24427f">Stage 1</text>
+    <text x="60" y="178" font-size="20" font-weight="700" fill="#18233b">Name + description</text>
+    <text x="60" y="221" font-size="16" fill="#34415c">Always visible to the agent</text>
+    <text x="60" y="247" font-size="16" fill="#34415c">(decision to load)</text>
+
+    <path d="M345 200 H385" fill="none" stroke="#52617b" stroke-width="3"/>
+    <path d="M385 200 L374 193 M385 200 L374 207" fill="none" stroke="#52617b" stroke-width="3"/>
+
+    <rect x="405" y="105" width="300" height="190" rx="14" fill="#ffffff" stroke="#2d806c" stroke-width="2"/>
+    <text x="430" y="143" font-size="18" font-weight="700" fill="#226552">Stage 2</text>
+    <text x="430" y="178" font-size="20" font-weight="700" fill="#18233b">SKILL.md body</text>
+    <text x="430" y="221" font-size="16" fill="#34415c">Loads only when the</text>
+    <text x="430" y="247" font-size="16" fill="#34415c">skill is triggered</text>
+
+    <path d="M715 200 H755" fill="none" stroke="#52617b" stroke-width="3"/>
+    <path d="M755 200 L744 193 M755 200 L744 207" fill="none" stroke="#52617b" stroke-width="3"/>
+
+    <rect x="775" y="105" width="310" height="190" rx="14" fill="#ffffff" stroke="#9b6b22" stroke-width="2"/>
+    <text x="800" y="143" font-size="18" font-weight="700" fill="#795119">Stage 3</text>
+    <text x="800" y="178" font-size="20" font-weight="700" fill="#18233b">Extra files</text>
+    <text x="800" y="221" font-size="16" fill="#34415c">Load only when</text>
+    <text x="800" y="247" font-size="16" fill="#34415c">requested or needed</text>
+  </g>
+</svg>

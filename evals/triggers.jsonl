@@ -1,0 +1,20 @@
+{"id":"t01","prompt":"I changed the password reset flow to send a one-time link instead of a temporary password. Suggest a commit message.","should":true}
+{"id":"t02","prompt":"Added caching for the product catalogue API responses; produce a concise Git commit message for this change.","should":true}
+{"id":"t03","prompt":"I fixed a crash when the settings page is opened with no saved preferences. Write a commit message for the change.","should":true}
+{"id":"t04","prompt":"Update the installation guide with the new container setup steps. Give me a suitable commit message.","should":true}
+{"id":"t05","prompt":"I extracted the date parsing code into a shared utility and updated its callers. Suggest the commit message.","should":true}
+{"id":"t06","prompt":"I added tests for expired invitation links and their error response. Turn that change description into a commit message.","should":true}
+{"id":"t07","prompt":"The release workflow now publishes packages only when a version tag is pushed. Please propose a commit message.","should":true}
+{"id":"t08","prompt":"I replaced the deprecated image library with the maintained package and adjusted imports. Write a Git commit message.","should":true}
+{"id":"t09","prompt":"Changed the dashboard button spacing and aligned the empty-state icon. Suggest a commit message for these edits.","should":true}
+{"id":"t10","prompt":"I reduced repeated database lookups in the report generator by reusing the loaded records. Generate a commit message.","should":true}
+{"id":"t11","prompt":"Classify this existing commit message by Conventional Commit type: \"fix: retry failed uploads\".","should":false}
+{"id":"t12","prompt":"Rewrite this commit message to be shorter without changing its meaning: \"feat(auth): add support for signing in with a one-time email link\".","should":false}
+{"id":"t13","prompt":"Turn these release notes into a concise pull request title: password reset now uses a one-time link.","should":false}
+{"id":"t14","prompt":"Write a changelog entry for this change: the report page now remembers the selected date range.","should":false}
+{"id":"t15","prompt":"Is \"fix: handle missing profile image\" a clear and correctly formatted commit message?","should":false}
+{"id":"t16","prompt":"What Conventional Commit type would fit the change \"added login\"? Just identify the type.","should":false}
+{"id":"t17","prompt":"Write a short description for a GitHub repository that helps teams review pull requests.","should":false}
+{"id":"t18","prompt":"Explain what the \"refactor\" prefix means in a Conventional Commit message.","should":false}
+{"id":"t19","prompt":"Improve the wording of this existing commit subject, keeping its current type: \"docs: update readme\".","should":false}
+{"id":"t20","prompt":"Summarize this feature as a release-note bullet, not a commit message: users can now export reports as CSV.","should":false}
