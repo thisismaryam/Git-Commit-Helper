@@ -58,3 +58,5 @@ The scorer prints one JSON object with trigger and answer-pass counts. No model 
 ## How it is evaluated
 
 The trigger cases include both requests to generate commit messages from change descriptions and close near-misses such as classifying or rewriting existing messages. A real evaluation records whether each case triggered the skill and whether each answer passed, with and without the skill. `EVALS.md` documents the metrics and leaves result fields blank until real runs are available.
+
+Day 1 verification complete.
